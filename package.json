@@ -1,0 +1,23 @@
+{
+  "name": "shopverse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ShopVerse — Explorable 3D E-Commerce Platform",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=@shopverse/shared-types && npm run db:generate && npm run build --workspace=@shopverse/database && npm run build --workspace=@shopverse/api && npm run build --workspace=@shopverse/web",
+    "dev:api": "npm run dev --workspace=@shopverse/api",
+    "dev:web": "npm run dev --workspace=@shopverse/web",
+    "db:generate": "npm run generate --workspace=@shopverse/database",
+    "db:push": "npm run push --workspace=@shopverse/database",
+    "db:seed": "npm run seed --workspace=@shopverse/database",
+    "test:api": "npm run test --workspace=@shopverse/api",
+    "typecheck": "npm run typecheck --workspace=@shopverse/shared-types && npm run typecheck --workspace=@shopverse/database && npm run typecheck --workspace=@shopverse/api && npm run typecheck --workspace=@shopverse/web"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
