@@ -6,6 +6,7 @@ const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 const nextConfig: NextConfig = {
   transpilePackages: ['@shopverse/shared-types'],
   images: { unoptimized: true },
+  devIndicators: false,
 };
 
 export default withNextIntl(nextConfig);

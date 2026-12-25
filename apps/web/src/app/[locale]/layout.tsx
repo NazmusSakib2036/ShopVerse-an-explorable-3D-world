@@ -2,6 +2,7 @@ import { NextIntlClientProvider, hasLocale } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { CartDrawer } from '@/components/checkout/cart-drawer';
+import { Footer } from '@/components/footer';
 import { Navbar } from '@/components/navbar';
 import { Providers } from '@/components/providers';
 import { AiGuideWidget } from '@/components/world/ai-guide-widget';
@@ -31,7 +32,8 @@ export default async function LocaleLayout({
             <Navbar />
             <CartDrawer />
             <AiGuideWidget />
-            <main className="mx-auto max-w-6xl px-4 pb-16 pt-8">{children}</main>
+            <main className="mx-auto max-w-6xl px-4 pb-10 pt-8">{children}</main>
+            <Footer />
           </Providers>
         </NextIntlClientProvider>
       </body>

@@ -201,6 +201,14 @@ export function WorldHud({ districtName }: { districtName: string }) {
             {t('roamHint')}
           </div>
         )}
+        <a
+          href="https://nazmussakibpro.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="pointer-events-auto rounded-full bg-white/75 px-3 py-1 text-[10px] font-semibold text-slate-600 shadow-sm backdrop-blur-md transition hover:bg-white hover:text-indigo-600"
+        >
+          Design &amp; Developed by <span className="font-bold text-indigo-600">Nazmus Sakib</span>
+        </a>
       </div>
     </>
   );
